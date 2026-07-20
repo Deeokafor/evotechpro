@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EvotechPro | Professional Device Diagnostics & Repairs</title>
+  <!-- Vite compiles and maps your Tailwind v4 global.css cleanly into this entry pipeline -->
+  <link rel="stylesheet" href="/src/css/global.css" />
+  <script type="module" src="/src/scripts/script.js"></script>
+</head>
+<body class="bg-brand-white text-brand-navy dark:bg-brand-navy dark:text-brand-white antialiased min-h-screen flex flex-col selection:bg-brand-primary selection:text-white">
+
+  <!-- SECTION 1: Persistent Header & Navigation -->
+  <app-header></app-header>
+
+  <main class="grow animate-fade-in-fast">
+    
+    <!-- SECTION 2: Hero Restoration Segment -->
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-brand-navy">
+      <!-- Background Image with Tailwind Object Cover -->
+      <div class="absolute inset-0 z-0">
+        <img src="/src/assets/hero.jpg" alt="Diagnostics Lab" class="w-full h-full object-cover object-center opacity-30">
+        <!-- Gradient Overlay matching the brand design system -->
+        <div class="absolute inset-0 bg-linear-to-tr from-brand-navy via-brand-navy/90 to-brand-primary/30 mix-blend-multiply"></div>
+        <div class="absolute inset-0 bg-linear-to-b from-transparent via-brand-navy/20 to-brand-white dark:to-brand-navy"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-4xl mx-auto px-6 text-center py-24">
+        <span class="inline-block text-xs font-bold tracking-widest text-brand-accent uppercase bg-brand-primary/10 px-4 py-1.5 rounded-full mb-6 border border-brand-primary/20">Diagnostic Lab</span>
+        <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-white leading-tight mb-6">
+          Professional Device Diagnostics & Repair Services
+        </h1>
+        <p class="text-lg text-brand-light/80 max-w-2xl mx-auto mb-10 leading-relaxed">
+          Expert hardware repair with uncompromising precision. We restore your essential Apple devices to peak performance.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+          <a href="/services/" class="w-full sm:w-auto text-center bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-8 py-4 rounded-lg shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5">
+            View Our Services
+          </a>
+          <a href="/about/" class="w-full sm:w-auto text-center bg-transparent border border-brand-slate/50 hover:bg-white/10 text-white font-bold text-sm tracking-wide px-8 py-4 rounded-lg transition-all">
+            About Our Lab
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Core Operating Metrics -->
+    <section class="py-24 bg-brand-white dark:bg-brand-navy border-y border-brand-light dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-12 text-center">
+        <div>
+          <div class="text-5xl font-black text-brand-primary mb-2">99.4%</div>
+          <div class="text-xs uppercase tracking-widest font-bold text-brand-navy/50 dark:text-brand-light/50">Diagnostic Accuracy Rate</div>
+        </div>
+        <div>
+          <div class="text-5xl font-black text-brand-primary mb-2">&lt; 45m</div>
+          <div class="text-xs uppercase tracking-widest font-bold text-brand-navy/50 dark:text-brand-light/50">Average Diagnostic Time</div>
+        </div>
+        <div>
+          <div class="text-5xl font-black text-brand-primary mb-2">15k+</div>
+          <div class="text-xs uppercase tracking-widest font-bold text-brand-navy/50 dark:text-brand-light/50">Repairs Completed</div>
+        </div>
+      </div>
+    </section>
+
+      <!-- SECTION 4: Diagnostic Isolation Framework -->
+      <section class="py-24 bg-brand-offwhite dark:bg-slate-950">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold tracking-tight mb-4">How We Diagnose Devices</h2>
+        <p class="text-brand-navy/70 dark:text-brand-light/70 leading-relaxed mb-8">
+          We don't guess or replace parts blindly. Our technicians perform precise signal tests, thermal scans, and power diagnostics to find the exact issue before starting any repairs.
+        </p>
+        <div class="p-6 bg-brand-white dark:bg-slate-900 border border-brand-light dark:border-slate-800 rounded-xl text-left shadow-sm">
+          <h4 class="text-sm font-bold text-brand-primary uppercase tracking-wider mb-2">Our Lab Standards</h4>
+          <ul class="space-y-2 text-sm text-brand-navy/80 dark:text-brand-light/80">
+            <li class="flex items-center"><span class="text-brand-primary mr-2">✓</span> Dust-free, ESD-safe workstations</li>
+            <li class="flex items-center"><span class="text-brand-primary mr-2">✓</span> Advanced diagnostic tools and logic analyzers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOMEPAGE SERVICES GRID SECTION -->
+    <app-services></app-services>
+
+  <!-- HOMEPAGE CALL TO ACTION SECTION -->
+  <section class="relative py-24 bg-linear-to-r from-brand-navy via-brand-navy to-brand-primary/30 dark:from-slate-950 dark:via-slate-950 dark:to-brand-navy text-white overflow-hidden transition-colors duration-300">
+    <!-- Subtle Background Decorative Accents -->
+    <div class="absolute -top-32 -right-32 w-72 h-72 bg-brand-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-32 -left-32 w-72 h-72 bg-brand-accent/15 rounded-full blur-3xl pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <!-- Content Core Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Typography Grouping -->
+        <div class="lg:col-span-7 text-left space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-accent">
+            Fast, Expert Diagnostics
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-white leading-tight">
+            Ready to restore your Apple device to perfect health?
+          </h2>
+          <p class="text-base text-brand-slate max-w-xl leading-relaxed">
+            Don't let device issues disrupt your day. Bring your iPhone, Mac, or iPad to Evotechpro for a deep, precise diagnostics assessment today.
+          </p>
+        </div>
+        
+        <!-- Action Button Grouping Matrix -->
+        <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-4 justify-end w-full">
+          <!-- Primary Action Button -->
+          <a 
+            href="/contact/" 
+            class="w-full sm:w-auto lg:w-full xl:w-auto text-center bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-8 py-4 rounded-xl shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+          >
+            Book an Appointment
+          </a>
+          
+          <!-- Secondary De-emphasized Button Array Frame -->
+          <a 
+            href="https://wa.me/2348032471589?text=Hello%20Evotechpro,%20I%20need%20a%20repair%20quote"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto lg:w-full xl:w-auto text-center bg-transparent border border-brand-slate/40 hover:bg-white/10 text-white font-bold text-sm tracking-wide px-8 py-4 rounded-xl transition-all cursor-pointer"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- SECTION 5: Immersive Mega Footer (Strictly Constrained to 3/4 Viewport Height: h-[75vh]) -->
+  <app-footer></app-footer>
+
+  <!-- Persistent WhatsApp Widget Component -->
+  <app-whatsapp></app-whatsapp>
+</body>
+</html>

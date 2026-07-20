@@ -1,5 +1,6 @@
 class AppServices extends HTMLElement {
   connectedCallback() {
+    const base = import.meta.env.BASE_URL || '/';
     this.classList.add('py-24', 'bg-brand-white', 'dark:bg-brand-navy', 'block');
     
     // Check if the "View All Services" button should be hidden
@@ -113,7 +114,7 @@ class AppServices extends HTMLElement {
         <!-- View All Services Button Link -->
         ${hideButton ? '' : `
         <div class="text-center">
-          <a href="/services/" class="inline-block bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-10 py-4 rounded-xl shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+          <a href="${base}services/" class="inline-block bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-10 py-4 rounded-xl shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
             View All Services
           </a>
         </div>

@@ -1,5 +1,6 @@
 class AppFooter extends HTMLElement {
   connectedCallback() {
+    const base = import.meta.env.BASE_URL || '/';
     this.innerHTML = `
       <!-- FOOTER SECTION (Takes up exactly 3/4 of your screen on desktop: lg:h-[75vh]) -->
   <footer class="bg-brand-navy text-brand-white h-auto lg:h-[75vh] relative flex flex-col justify-between overflow-hidden border-t-8 border-brand-primary">
@@ -52,22 +53,22 @@ class AppFooter extends HTMLElement {
         <h3 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-6">Browse Our Site</h3>
         <ul class="space-y-3 text-sm">
           <li>
-            <a href="/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${base}" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Home
             </a>
           </li>
           <li>
-            <a href="/about/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${base}about/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> About Us
             </a>
           </li>
           <li>
-            <a href="/services/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${base}services/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Services
             </a>
           </li>
           <li>
-            <a href="/contact/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${base}contact/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Contact Us
             </a>
           </li>

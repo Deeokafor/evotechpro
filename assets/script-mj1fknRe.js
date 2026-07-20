@@ -1,4 +1,4 @@
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=class extends HTMLElement{connectedCallback(){this.innerHTML=`
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=class extends HTMLElement{connectedCallback(){let e=`/evotechpro/`;this.innerHTML=`
       <!-- FOOTER SECTION (Takes up exactly 3/4 of your screen on desktop: lg:h-[75vh]) -->
   <footer class="bg-brand-navy text-brand-white h-auto lg:h-[75vh] relative flex flex-col justify-between overflow-hidden border-t-8 border-brand-primary">
     
@@ -50,22 +50,22 @@
         <h3 class="text-sm font-bold uppercase tracking-wider text-brand-primary mb-6">Browse Our Site</h3>
         <ul class="space-y-3 text-sm">
           <li>
-            <a href="/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${e}" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Home
             </a>
           </li>
           <li>
-            <a href="/about/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${e}about/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> About Us
             </a>
           </li>
           <li>
-            <a href="/services/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${e}services/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Services
             </a>
           </li>
           <li>
-            <a href="/contact/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
+            <a href="${e}contact/" class="text-brand-slate hover:text-brand-primary transition-colors duration-200 flex items-center">
               <span class="text-brand-primary mr-2 text-xs">→</span> Contact Us
             </a>
           </li>
@@ -101,18 +101,18 @@
       </div>
     </div>
   </footer>
-    `}};customElements.define(`app-footer`,e);var t=class extends HTMLElement{connectedCallback(){this.classList.add(`sticky`,`top-0`,`z-50`,`bg-brand-white/90`,`dark:bg-brand-navy/90`,`backdrop-blur-md`,`border-b`,`border-brand-light`,`dark:border-slate-800`,`block`),this.innerHTML=`
+    `}};customElements.define(`app-footer`,e);var t=class extends HTMLElement{connectedCallback(){this.classList.add(`sticky`,`top-0`,`z-50`,`bg-brand-white/90`,`dark:bg-brand-navy/90`,`backdrop-blur-md`,`border-b`,`border-brand-light`,`dark:border-slate-800`,`block`);let e=`/evotechpro/`;this.innerHTML=`
       <nav class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <a href="/" class="text-2xl font-bold tracking-tight text-brand-navy dark:text-white">
+        <a href="${e}" class="text-2xl font-bold tracking-tight text-brand-navy dark:text-white">
           Evotech<span class="text-brand-primary">Pro</span>
         </a>
         
         <!-- Native Multi-Page File Routes -->
         <ul class="hidden md:flex items-center space-x-8 text-sm font-semibold tracking-wide">
-          <li><a href="/" id="nav-home" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Home</a></li>
-          <li><a href="/about/" id="nav-about" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">About Us</a></li>
-          <li><a href="/services/" id="nav-services" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Services</a></li>
-          <li><a href="/contact/" id="nav-contact" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Contact Us</a></li>
+          <li><a href="${e}" id="nav-home" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Home</a></li>
+          <li><a href="${e}about/" id="nav-about" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">About Us</a></li>
+          <li><a href="${e}services/" id="nav-services" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Services</a></li>
+          <li><a href="${e}contact/" id="nav-contact" class="text-brand-navy/70 dark:text-brand-light/70 hover:text-brand-primary dark:hover:text-brand-primary transition-colors">Contact Us</a></li>
         </ul>
 
         <!-- Mobile Menu Navigation Toggle Trigger Button -->
@@ -125,12 +125,12 @@
       
       <!-- Mobile Navigation Layer Overlay Drawer -->
       <div id="mobile-menu" class="hidden md:hidden bg-brand-white dark:bg-brand-navy border-b border-brand-light dark:border-slate-800 absolute w-full left-0 px-6 py-4 space-y-3 shadow-lg">
-        <a href="/" id="mobile-nav-home" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Home</a>
-        <a href="/about/" id="mobile-nav-about" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">About Us</a>
-        <a href="/services/" id="mobile-nav-services" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Services</a>
-        <a href="/contact/" id="mobile-nav-contact" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Contact Us</a>
+        <a href="${e}" id="mobile-nav-home" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Home</a>
+        <a href="${e}about/" id="mobile-nav-about" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">About Us</a>
+        <a href="${e}services/" id="mobile-nav-services" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Services</a>
+        <a href="${e}contact/" id="mobile-nav-contact" class="block font-semibold text-brand-navy/70 dark:text-brand-light/70 py-2">Contact Us</a>
       </div>
-    `;let e=window.location.pathname,t=`home`;e.includes(`/about/`)?t=`about`:e.includes(`/services/`)?t=`services`:e.includes(`/contact/`)&&(t=`contact`);let n=this.querySelector(`#nav-${t}`);n&&(n.classList.remove(`text-brand-navy/70`,`dark:text-brand-light/70`,`hover:text-brand-primary`,`dark:hover:text-brand-primary`,`transition-colors`),n.classList.add(`text-brand-primary`));let r=this.querySelector(`#mobile-nav-${t}`);r&&(r.classList.remove(`text-brand-navy/70`,`dark:text-brand-light/70`),r.classList.add(`text-brand-primary`));let i=this.querySelector(`#mobile-menu-toggle`),a=this.querySelector(`#mobile-menu`);i&&a&&i.addEventListener(`click`,()=>{a.classList.toggle(`hidden`)})}};customElements.define(`app-header`,t);var n=class extends HTMLElement{connectedCallback(){this.classList.add(`py-24`,`bg-brand-white`,`dark:bg-brand-navy`,`block`);let e=this.hasAttribute(`hide-button`);this.innerHTML=`
+    `;let t=window.location.pathname,n=`home`;t.includes(`/about/`)?n=`about`:t.includes(`/services/`)?n=`services`:t.includes(`/contact/`)&&(n=`contact`);let r=this.querySelector(`#nav-${n}`);r&&(r.classList.remove(`text-brand-navy/70`,`dark:text-brand-light/70`,`hover:text-brand-primary`,`dark:hover:text-brand-primary`,`transition-colors`),r.classList.add(`text-brand-primary`));let i=this.querySelector(`#mobile-nav-${n}`);i&&(i.classList.remove(`text-brand-navy/70`,`dark:text-brand-light/70`),i.classList.add(`text-brand-primary`));let a=this.querySelector(`#mobile-menu-toggle`),o=this.querySelector(`#mobile-menu`);a&&o&&a.addEventListener(`click`,()=>{o.classList.toggle(`hidden`)})}};customElements.define(`app-header`,t);var n=class extends HTMLElement{connectedCallback(){this.classList.add(`py-24`,`bg-brand-white`,`dark:bg-brand-navy`,`block`);let e=this.hasAttribute(`hide-button`);this.innerHTML=`
       <div class="max-w-7xl mx-auto px-6">
         
         <!-- Section Title Area -->
@@ -238,7 +238,7 @@
         <!-- View All Services Button Link -->
         ${e?``:`
         <div class="text-center">
-          <a href="/services/" class="inline-block bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-10 py-4 rounded-xl shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+          <a href="/evotechpro/services/" class="inline-block bg-brand-primary hover:bg-brand-dark text-white font-bold text-sm tracking-wide px-10 py-4 rounded-xl shadow-lg shadow-brand-primary/20 transition-all transform hover:-translate-y-0.5 cursor-pointer">
             View All Services
           </a>
         </div>
